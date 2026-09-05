@@ -1,0 +1,50 @@
+[
+  {
+    "id": "taxes",
+    "label": "Taxes & Spending",
+    "prompt": "State and local taxes should be raised to expand public services.",
+    "description": "Covers views on tax rates and the size of the public budget."
+  },
+  {
+    "id": "healthcare",
+    "label": "Healthcare",
+    "prompt": "Government should expand its role in providing or subsidizing healthcare coverage.",
+    "description": "Covers views on public vs. private healthcare coverage."
+  },
+  {
+    "id": "climate",
+    "label": "Climate & Energy",
+    "prompt": "The city/state should adopt stricter regulations to cut carbon emissions, even if it raises costs for businesses.",
+    "description": "Covers views on environmental regulation and energy policy."
+  },
+  {
+    "id": "housing",
+    "label": "Housing",
+    "prompt": "Zoning rules should be relaxed to allow more housing to be built, including multi-family units in single-family neighborhoods.",
+    "description": "Covers views on zoning, density, and housing affordability."
+  },
+  {
+    "id": "public_safety",
+    "label": "Public Safety",
+    "prompt": "Funding for police departments should be increased.",
+    "description": "Covers views on policing budgets and public safety strategy."
+  },
+  {
+    "id": "education",
+    "label": "Education",
+    "prompt": "Public funding should be available for students to attend private or charter schools.",
+    "description": "Covers views on school choice and public education funding."
+  },
+  {
+    "id": "immigration",
+    "label": "Immigration",
+    "prompt": "Local government should cooperate with federal immigration enforcement.",
+    "description": "Covers views on the relationship between local and federal immigration policy."
+  },
+  {
+    "id": "infrastructure",
+    "label": "Infrastructure & Transit",
+    "prompt": "Public transit should receive a larger share of the infrastructure budget than road expansion.",
+    "description": "Covers views on transportation investment priorities."
+  }
+]

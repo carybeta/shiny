@@ -1,0 +1,109 @@
+{
+  "_note": "SAMPLE DATA. Rivertown is a fictional city and all candidates below are fictional, used only to demonstrate the feature. A production integration must replace this file with a licensed, regularly-updated nonpartisan data source (see README) and must never fabricate a stance for a real candidate.",
+  "races": [
+    {
+      "id": "rivertown-mayor",
+      "office": "Mayor",
+      "jurisdiction": "Rivertown",
+      "electionDate": "2026-11-03"
+    },
+    {
+      "id": "rivertown-council-d4",
+      "office": "City Council, District 4",
+      "jurisdiction": "Rivertown",
+      "electionDate": "2026-11-03"
+    }
+  ],
+  "candidates": [
+    {
+      "id": "a-delgado",
+      "raceId": "rivertown-mayor",
+      "name": "Ava Delgado",
+      "party": "Independent",
+      "incumbent": false,
+      "website": "https://example.org/delgado",
+      "stances": [
+        { "issueId": "taxes", "position": "lean_support", "summary": "Supports a modest tax increase earmarked for transit and housing programs.", "sourceUrl": "https://example.org/delgado/platform#budget", "sourceDate": "2026-06-01" },
+        { "issueId": "healthcare", "position": "support", "summary": "Backs a city-subsidized clinic program for uninsured residents.", "sourceUrl": "https://example.org/delgado/platform#health", "sourceDate": "2026-06-01" },
+        { "issueId": "climate", "position": "support", "summary": "Proposes a local emissions-reduction ordinance for new commercial buildings.", "sourceUrl": "https://example.org/delgado/platform#climate", "sourceDate": "2026-06-01" },
+        { "issueId": "housing", "position": "support", "summary": "Backs citywide upzoning to allow duplexes and triplexes in most residential areas.", "sourceUrl": "https://example.org/delgado/platform#housing", "sourceDate": "2026-06-01" },
+        { "issueId": "public_safety", "position": "neutral", "summary": "Says police budget should stay flat while funding is redirected toward mental-health co-response teams.", "sourceUrl": "https://example.org/delgado/platform#safety", "sourceDate": "2026-06-01" },
+        { "issueId": "education", "position": "oppose", "summary": "Opposes diverting public funds to private/charter school vouchers.", "sourceUrl": "https://example.org/delgado/platform#education", "sourceDate": "2026-06-01" },
+        { "issueId": "immigration", "position": "oppose", "summary": "Opposes local police cooperation with federal immigration enforcement requests.", "sourceUrl": "https://example.org/delgado/platform#immigration", "sourceDate": "2026-06-01" },
+        { "issueId": "infrastructure", "position": "support", "summary": "Wants bus rapid transit expansion prioritized over new road lanes.", "sourceUrl": "https://example.org/delgado/platform#transit", "sourceDate": "2026-06-01" }
+      ]
+    },
+    {
+      "id": "m-okafor",
+      "raceId": "rivertown-mayor",
+      "name": "Marcus Okafor",
+      "party": "Independent",
+      "incumbent": true,
+      "website": "https://example.org/okafor",
+      "stances": [
+        { "issueId": "taxes", "position": "oppose", "summary": "Opposes raising the local tax rate; favors cutting discretionary spending instead.", "sourceUrl": "https://example.org/okafor/record#budget", "sourceDate": "2026-05-15" },
+        { "issueId": "healthcare", "position": "lean_oppose", "summary": "Prefers directing existing funds to nonprofit clinics rather than a new city program.", "sourceUrl": "https://example.org/okafor/record#health", "sourceDate": "2026-05-15" },
+        { "issueId": "climate", "position": "lean_oppose", "summary": "Voted against a 2025 emissions ordinance citing cost concerns for small businesses.", "sourceUrl": "https://example.org/okafor/record#climate", "sourceDate": "2025-09-12" },
+        { "issueId": "housing", "position": "lean_oppose", "summary": "Supports targeted rezoning near transit stops but not citywide upzoning.", "sourceUrl": "https://example.org/okafor/record#housing", "sourceDate": "2026-05-15" },
+        { "issueId": "public_safety", "position": "support", "summary": "Has increased the police budget in each of the last three city budgets.", "sourceUrl": "https://example.org/okafor/record#safety", "sourceDate": "2026-05-15" },
+        { "issueId": "education", "position": "neutral", "summary": "Has not taken a public position on voucher funding as mayor.", "sourceUrl": "https://example.org/okafor/record#education", "sourceDate": "2026-05-15" },
+        { "issueId": "immigration", "position": "no_position", "summary": "No public statement found on this question.", "sourceUrl": "https://example.org/okafor/record", "sourceDate": "2026-05-15" },
+        { "issueId": "infrastructure", "position": "lean_oppose", "summary": "Prioritized a road-widening project over transit expansion in the current budget.", "sourceUrl": "https://example.org/okafor/record#transit", "sourceDate": "2026-05-15" }
+      ]
+    },
+    {
+      "id": "p-nguyen",
+      "raceId": "rivertown-mayor",
+      "name": "Priya Nguyen",
+      "party": "Independent",
+      "incumbent": false,
+      "website": "https://example.org/nguyen",
+      "stances": [
+        { "issueId": "taxes", "position": "neutral", "summary": "Proposes a spending review before deciding on tax changes.", "sourceUrl": "https://example.org/nguyen/platform#budget", "sourceDate": "2026-06-10" },
+        { "issueId": "healthcare", "position": "lean_support", "summary": "Supports expanding an existing sliding-scale clinic program rather than creating a new one.", "sourceUrl": "https://example.org/nguyen/platform#health", "sourceDate": "2026-06-10" },
+        { "issueId": "climate", "position": "neutral", "summary": "Supports voluntary business incentives over new mandates at this time.", "sourceUrl": "https://example.org/nguyen/platform#climate", "sourceDate": "2026-06-10" },
+        { "issueId": "housing", "position": "lean_support", "summary": "Backs upzoning near transit corridors, undecided on citywide changes.", "sourceUrl": "https://example.org/nguyen/platform#housing", "sourceDate": "2026-06-10" },
+        { "issueId": "public_safety", "position": "lean_support", "summary": "Supports modest police budget growth tied to community-policing training requirements.", "sourceUrl": "https://example.org/nguyen/platform#safety", "sourceDate": "2026-06-10" },
+        { "issueId": "education", "position": "lean_support", "summary": "Open to a small pilot voucher program with outcome reporting requirements.", "sourceUrl": "https://example.org/nguyen/platform#education", "sourceDate": "2026-06-10" },
+        { "issueId": "immigration", "position": "no_position", "summary": "No public statement found on this question.", "sourceUrl": "https://example.org/nguyen/platform", "sourceDate": "2026-06-10" },
+        { "issueId": "infrastructure", "position": "neutral", "summary": "Wants a balanced split between transit and road maintenance funding.", "sourceUrl": "https://example.org/nguyen/platform#transit", "sourceDate": "2026-06-10" }
+      ]
+    },
+    {
+      "id": "j-brandt",
+      "raceId": "rivertown-council-d4",
+      "name": "Jordan Brandt",
+      "party": "Independent",
+      "incumbent": true,
+      "website": "https://example.org/brandt",
+      "stances": [
+        { "issueId": "taxes", "position": "lean_oppose", "summary": "Voted against the last two proposed local tax increases.", "sourceUrl": "https://example.org/brandt/record#budget", "sourceDate": "2026-04-20" },
+        { "issueId": "healthcare", "position": "no_position", "summary": "Healthcare policy is outside council's typical scope; no public statement found.", "sourceUrl": "https://example.org/brandt/record", "sourceDate": "2026-04-20" },
+        { "issueId": "climate", "position": "neutral", "summary": "Supported a study on emissions rules but has not committed to specific regulations.", "sourceUrl": "https://example.org/brandt/record#climate", "sourceDate": "2026-04-20" },
+        { "issueId": "housing", "position": "oppose", "summary": "Voted against relaxing single-family zoning in District 4.", "sourceUrl": "https://example.org/brandt/record#housing", "sourceDate": "2025-11-03" },
+        { "issueId": "public_safety", "position": "support", "summary": "Sponsored the district's neighborhood policing expansion.", "sourceUrl": "https://example.org/brandt/record#safety", "sourceDate": "2026-04-20" },
+        { "issueId": "education", "position": "no_position", "summary": "No public statement found on this question.", "sourceUrl": "https://example.org/brandt/record", "sourceDate": "2026-04-20" },
+        { "issueId": "immigration", "position": "no_position", "summary": "No public statement found on this question.", "sourceUrl": "https://example.org/brandt/record", "sourceDate": "2026-04-20" },
+        { "issueId": "infrastructure", "position": "lean_oppose", "summary": "Prioritized local road repaving projects over transit funding requests.", "sourceUrl": "https://example.org/brandt/record#transit", "sourceDate": "2026-04-20" }
+      ]
+    },
+    {
+      "id": "s-alawi",
+      "raceId": "rivertown-council-d4",
+      "name": "Sara Alawi",
+      "party": "Independent",
+      "incumbent": false,
+      "website": "https://example.org/alawi",
+      "stances": [
+        { "issueId": "taxes", "position": "support", "summary": "Campaigning on a targeted tax increase to fund a district sidewalk and park program.", "sourceUrl": "https://example.org/alawi/platform#budget", "sourceDate": "2026-07-02" },
+        { "issueId": "healthcare", "position": "no_position", "summary": "Healthcare policy is outside council's typical scope; no public statement found.", "sourceUrl": "https://example.org/alawi/platform", "sourceDate": "2026-07-02" },
+        { "issueId": "climate", "position": "support", "summary": "Supports a district-level tree canopy and stormwater ordinance.", "sourceUrl": "https://example.org/alawi/platform#climate", "sourceDate": "2026-07-02" },
+        { "issueId": "housing", "position": "support", "summary": "Campaigning on allowing accessory dwelling units district-wide.", "sourceUrl": "https://example.org/alawi/platform#housing", "sourceDate": "2026-07-02" },
+        { "issueId": "public_safety", "position": "neutral", "summary": "Wants an independent audit before committing to a budget change.", "sourceUrl": "https://example.org/alawi/platform#safety", "sourceDate": "2026-07-02" },
+        { "issueId": "education", "position": "no_position", "summary": "No public statement found on this question.", "sourceUrl": "https://example.org/alawi/platform", "sourceDate": "2026-07-02" },
+        { "issueId": "immigration", "position": "no_position", "summary": "No public statement found on this question.", "sourceUrl": "https://example.org/alawi/platform", "sourceDate": "2026-07-02" },
+        { "issueId": "infrastructure", "position": "support", "summary": "Campaigning on a protected bike lane network for the district.", "sourceUrl": "https://example.org/alawi/platform#transit", "sourceDate": "2026-07-02" }
+      ]
+    }
+  ]
+}
